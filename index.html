@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Via: plan trips together</title>
+<meta name="claude:search" content="Website for Via, a group trip planning app for iPhone and iPad. Shows the app's map, group voting and cost splitting, and links to its privacy policy and support page. Dusk skyline artwork with phone screenshots.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Via is an iPhone and iPad app for planning a trip with friends: one map, one itinerary, votes and shared costs.">
+<link rel="icon" href="assets/icon.png"><link rel="apple-touch-icon" href="assets/icon.png"><link rel="stylesheet" href="assets/style.css">
+<style>
+.hero{background:var(--plum) url(assets/dusk.jpg) 62% 0/auto min(620px,78vh) no-repeat;color:#fff;position:relative}
+@media(min-width:1240px){.hero{background-size:100% auto}}
+.hero::before{content:"";position:absolute;inset:0;background:linear-gradient(#24113f99,#24113f80 35%,#24113f 620px)}
+.hero>*{position:relative}
+.lead{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(24px,6vw,90px);align-items:center;padding-block:clamp(24px,5vw,60px) 0}
+.lead p{font-size:1.25rem;line-height:1.45;max-width:30em;margin-top:18px}.lead .soon{font-weight:750;font-size:1.05rem}
+.phone{border:7px solid #0d0718;border-radius:44px;overflow:hidden;background:#0d0718;width:min(300px,100%);margin-inline:auto}.phone img{border-radius:36px;width:100%}
+.lead .phone{height:clamp(380px,46vw,540px);border-bottom:0;border-radius:44px 44px 0 0;align-self:end}.lead .phone img{border-radius:36px 36px 0 0}
+.how{padding-block:clamp(56px,8vw,104px)}
+.how .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+ol{list-style:none;margin:34px 0 0;padding:0}
+ol li{position:relative;padding:0 0 30px 44px}
+ol li::before{content:"";position:absolute;left:4px;top:3px;width:20px;height:20px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--pin)}
+ol li:not(:last-child)::after{content:"";position:absolute;left:12.5px;top:32px;bottom:2px;border-left:3px dotted var(--pin)}
+ol p{color:var(--soft);margin-top:4px}
+.pair{display:grid;align-items:start;grid-template-columns:1fr 1fr;gap:18px}.pair .phone:last-child{margin-top:64px}.pair .phone{border-width:5px;border-radius:34px}.pair img{border-radius:28px}
+.cost{background:#e02963;color:#fff;padding-block:clamp(48px,7vw,84px)}
+.cost .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,80px);margin-top:30px}
+.cost ul{margin:14px 0 0;padding:0;list-style:none}.cost li{padding:11px 0;border-top:1px solid #ffffff70;font-weight:550}
+.own{padding-block:clamp(56px,8vw,96px)}.own p{font-size:1.15rem;max-width:36em;margin-top:14px}
+@media(max-width:760px){.lead,.how .in,.cost .two{grid-template-columns:minmax(0,1fr)}.lead .phone{height:400px;width:270px}.hero{background-size:auto 560px}.hero::before{background:linear-gradient(#24113f99,#24113f80 200px,#24113f 540px)}}
+</style></head><body>
+<div class="hero"><header><div class="in"><a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="36" height="36">Via</a><nav><a href="privacy/index.html">Privacy</a><a href="support/index.html">Support</a></nav></div></header>
+<main><div class="in lead"><div><h1>Plan the trip together</h1><p>Via puts your group’s places, plans, votes and costs in one trip that everyone can open.</p><p class="soon">Coming soon to the App Store for iPhone and iPad</p></div>
+<div class="phone"><img src="assets/group.jpg" width="721" height="1568" alt="A Lisbon trip in Via: a map with pins above a group panel where three travelers vote on places"></div></div></main></div>
+<section class="how"><div class="in"><div><h2>From “we should go” to who owes what</h2><ol>
+<li><h3>Put everything on one map</h3><p>Search for places, or import them from a link or a screenshot. Each day’s stops show up in order.</p></li>
+<li><h3>Let the group vote</h3><p>Friends vote on ideas. The favorites go on the calendar.</p></li>
+<li><h3>Add bookings without retyping</h3><p>Scan or paste a confirmation, check what Via read, then save it to the right day.</p></li>
+<li><h3>Split costs in any currency</h3><p>Record who paid, split it evenly or by amount, and see who needs to pay whom.</p></li>
+<li><h3>Keep it with you</h3><p>Your saved plans open offline. Maps and new searches need a connection.</p></li></ol></div>
+<div class="pair"><div class="phone"><img loading="lazy" src="assets/map.jpg" width="721" height="1568" alt="A trip map with a route to Belém Tower, and a panel asking which traveler you are"></div><div class="phone"><img loading="lazy" src="assets/split.jpg" width="721" height="1568" alt="Split and settle up screen listing who pays Ana and each person’s balance"></div></div></div></section>
+<section class="cost"><div class="in"><h2>Planning together is free</h2><div class="two">
+<div><h3>Free for everyone</h3><ul><li>Maps, itineraries and voting</li><li>Cost splitting and settling up</li><li>Ask Via, the trip assistant</li><li>Sharing up to two of your trips</li></ul></div>
+<div><h3>With a Trip Pass or Via Pro</h3><ul><li>Attach tickets and boarding passes</li><li>Share more than two trips</li><li>Private iCloud sync across your devices, with Pro</li><li>A Trip Pass covers one trip for the whole group. Pro covers all of yours.</li></ul></div></div></div></section>
+<section class="own"><div class="in"><h2>Your trips stay yours</h2><p>Via has no ads, no analytics and no Via account to create. Trips are saved on your device, and the developer can’t see them. <a href="privacy/index.html">Read the privacy policy</a></p></div></section>
+<footer><div class="in"><p>Via is made by Rayyan Ghozi.<br><a href="mailto:askviasupport@gmail.com">askviasupport@gmail.com</a></p><nav><a href="privacy/index.html">Privacy</a><a href="support/index.html">Support</a></nav></div></footer>
+</body></html>

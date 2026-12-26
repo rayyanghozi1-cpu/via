@@ -1,0 +1,27 @@
+@font-face{font-family:Figtree;src:url(figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#150d26);--ink:light-dark(#1d1033,#f4effc);--soft:light-dark(#5a4d72,#bfb3d4);--line:light-dark(#ded6ea,#3a2d56);--link:light-dark(#0b4fe0,#8db4ff);--pin:#e02963;--plum:#24113f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Figtree,-apple-system,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(2.6rem,7vw,4.4rem);font-weight:800}h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800}h3{font-size:1.25rem;font-weight:750;letter-spacing:-.01em}
+p{margin:.5em 0 0}a{color:var(--link);text-underline-offset:3px}img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid var(--link);outline-offset:3px;border-radius:6px}
+.in{width:min(1120px,100% - 40px);margin-inline:auto}
+header .in{display:flex;align-items:center;justify-content:space-between;padding-block:14px}
+header a{color:inherit;text-decoration:none;font-weight:650;display:inline-flex;align-items:center;min-height:44px}
+header a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+.brand{gap:10px;font-size:1.3rem;font-weight:800}.brand img{width:36px;height:36px;border-radius:9px}
+nav{display:flex;gap:22px}
+footer{background:var(--plum);color:#e9e0f7;padding-block:34px}footer a{color:#fff}
+footer .in{display:flex;flex-wrap:wrap;gap:8px 28px;justify-content:space-between}footer p{margin:0}
+footer nav a{min-height:44px;display:inline-flex;align-items:center}
+/* Privacy and support */
+.page{padding-block:clamp(28px,5vw,64px) 80px}.page h1{font-size:clamp(2.3rem,6vw,3.4rem)}
+.text{max-width:680px}.text section{border-top:1px solid var(--line);margin-top:34px;padding-top:26px}
+.text h2{font-size:1.5rem;letter-spacing:-.01em}.text ul{padding-left:1.2em;margin:.6em 0 0}.text li{margin-top:.4em}.note{color:var(--soft)}
+.mail{display:inline-block;font-size:clamp(1.2rem,5vw,1.7rem);font-weight:750;margin-top:18px;overflow-wrap:anywhere}
+details{border-top:1px solid var(--line)}details:last-of-type{border-bottom:1px solid var(--line)}
+summary{font-weight:700;padding:16px 0;cursor:pointer;min-height:44px}details p{margin:0 0 18px;max-width:62ch}
+@media(max-width:480px){nav{gap:16px}}
